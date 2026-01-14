@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# FAISS DB
+backend/app/rag/faiss.index
+backend/app/rag/meta.pkl
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
